@@ -1,0 +1,33 @@
+{
+ "app": {
+  "apk": {
+   "file": "hordebound-0.4.1-9d82a6113858.apk",
+   "sha256": "9d82a61138587058c0f2dde9e099fbdbcd69c1f74ad592180ecb078a6f529808",
+   "size": 41881923
+  },
+  "latest_code": 9,
+  "latest_name": "0.4.1",
+  "min_code": 0,
+  "notes": "0.4.1: ba\u00fa super \u00edm\u00e3 de XP, carta Disparo M\u00faltiplo, atualiza\u00e7\u00e3o autom\u00e1tica corrigida"
+ },
+ "content": [
+  {
+   "app_code": 8,
+   "file": "content-c8-v1-17e85cfc954b.pck",
+   "sha256": "17e85cfc954b05e34871c0db0da63ddb4f0b32e4c7b1d6d611a0c6d71f3b8d7c",
+   "size": 14082168,
+   "version": 1
+  },
+  {
+   "app_code": 9,
+   "file": "content-c9-v1-719dbb8fbe8e.pck",
+   "sha256": "719dbb8fbe8e0cd406ccbf0f208a761975676ab5c920e57c3e2f720e20efc02c",
+   "size": 14083740,
+   "version": 1
+  }
+ ],
+ "format": 1,
+ "game": "hordebound",
+ "generated_at": "2026-12-09T21:07:27Z",
+ "serial": 3
+}
