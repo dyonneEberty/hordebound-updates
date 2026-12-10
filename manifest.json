@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.5.0: Foice Carmesim (habilidade \u00e9pica), Colosso IA premium, zona segura que fecha"
+  "notes": "0.5.3: Foice Carmesim (propor\u00e7\u00e3o e fuma\u00e7a de transforma\u00e7\u00e3o), chef\u00e3o fase 2, drones vivos"
  },
  "content": [
   {
@@ -20,14 +20,14 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v4-738fcfa72c7f.pck",
-   "sha256": "738fcfa72c7f9743183cd7a9b161289b9c7171f27b1070c27984c4b0c823eba4",
-   "size": 16269184,
-   "version": 4
+   "file": "content-c9-v7-d216fcf7322f.pck",
+   "sha256": "d216fcf7322fa60149c81202cf52ac8b056f2fa70f0a97dfdce0dc0cebcc5ae2",
+   "size": 16310728,
+   "version": 7
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-10T00:35:14Z",
- "serial": 6
+ "generated_at": "2026-12-10T00:53:14Z",
+ "serial": 9
 }
