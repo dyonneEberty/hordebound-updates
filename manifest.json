@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.5.3: Foice Carmesim (propor\u00e7\u00e3o e fuma\u00e7a de transforma\u00e7\u00e3o), chef\u00e3o fase 2, drones vivos"
+  "notes": "0.5.4: Foice ativa, drones, chef\u00e3o fase 2, Hacker"
  },
  "content": [
   {
@@ -20,14 +20,14 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v7-d216fcf7322f.pck",
-   "sha256": "d216fcf7322fa60149c81202cf52ac8b056f2fa70f0a97dfdce0dc0cebcc5ae2",
-   "size": 16310728,
-   "version": 7
+   "file": "content-c9-v8-725a999140a6.pck",
+   "sha256": "725a999140a6ca3d2659a168c7cee5033261e5afd8475dc9165032f585abd7f9",
+   "size": 16345756,
+   "version": 8
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-10T00:53:14Z",
- "serial": 9
+ "generated_at": "2026-12-10T02:01:49Z",
+ "serial": 10
 }
