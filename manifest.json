@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.4.3: Colosso IA desafio premium (laser dos olhos, rede hologr\u00e1fica, recuo e cura, andar de aranha)"
+  "notes": "0.5.0: Foice Carmesim (habilidade \u00e9pica), Colosso IA premium, zona segura que fecha"
  },
  "content": [
   {
@@ -20,14 +20,14 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v3-ca08b591e54a.pck",
-   "sha256": "ca08b591e54a027e50b791c5c719b165e90fa92d732c4c583a8ffcc323a0e0f7",
-   "size": 14139072,
-   "version": 3
+   "file": "content-c9-v4-738fcfa72c7f.pck",
+   "sha256": "738fcfa72c7f9743183cd7a9b161289b9c7171f27b1070c27984c4b0c823eba4",
+   "size": 16269184,
+   "version": 4
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-09T23:54:58Z",
- "serial": 5
+ "generated_at": "2026-12-10T00:35:14Z",
+ "serial": 6
 }
