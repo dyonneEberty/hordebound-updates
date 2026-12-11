@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.6.3: card do jogador na tela de Conta"
+  "notes": "0.6.3: musica do chefao e do menu + card do jogador"
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v13-de2a10aee090.pck",
-   "sha256": "de2a10aee090209f5ffa6f28d6515ea4553b0c00c1e16e8a87bc7658eaf02084",
-   "size": 19671704,
-   "version": 13
+   "file": "content-c9-v14-4c98c43eaf1d.pck",
+   "sha256": "4c98c43eaf1d393f4e9e4d6f71c8741216719c4616be8db5472a634086af8d95",
+   "size": 20468148,
+   "version": 14
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-11T03:10:33Z",
- "serial": 15,
+ "generated_at": "2026-12-11T03:16:10Z",
+ "serial": 16,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
