@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.6.2: save na nuvem (contas) + atualiza\u00e7\u00f5es pelo servidor"
+  "notes": "0.6.2: trilha sonora + save na nuvem"
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v11-c9d8817baa4b.pck",
-   "sha256": "c9d8817baa4bea1ba98fe251998cbc7fc7e2f9da75bd5ead96a30a2a68813e22",
-   "size": 16358536,
-   "version": 11
+   "file": "content-c9-v12-9fd9c8066612.pck",
+   "sha256": "9fd9c80666128b07fa51f6e7ba86a284305faa55e33bd99e0a56fad75f093d3e",
+   "size": 19655812,
+   "version": 12
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-11T02:25:12Z",
- "serial": 13,
+ "generated_at": "2026-12-11T02:42:49Z",
+ "serial": 14,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
