@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.6.1: jornada sem fim + co-op para at\u00e9 4 jogadores"
+  "notes": "0.6.2: save na nuvem (contas) + atualiza\u00e7\u00f5es pelo servidor"
  },
  "content": [
   {
@@ -20,14 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v10-63a85cdea0f5.pck",
-   "sha256": "63a85cdea0f5e8a6bd9e83cc411848f21aaf6cc80259006a507df364d064763f",
-   "size": 16357912,
-   "version": 10
+   "file": "content-c9-v11-c9d8817baa4b.pck",
+   "sha256": "c9d8817baa4bea1ba98fe251998cbc7fc7e2f9da75bd5ead96a30a2a68813e22",
+   "size": 16358536,
+   "version": 11
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-10T03:22:07Z",
- "serial": 12
+ "generated_at": "2026-12-11T02:25:12Z",
+ "serial": 13,
+ "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
