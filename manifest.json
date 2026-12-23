@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.6.5: o tiro sai do cano da arma, mira da Hacker e plasma animado"
+  "notes": "0.6.6: disparo multiplo sai do cano da arma, em cone"
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v16-242c5a30b344.pck",
-   "sha256": "242c5a30b344f7873d5128ea2511221fa6d2f737f62619bcf7f926f3f008f746",
-   "size": 20730752,
-   "version": 16
+   "file": "content-c9-v17-7ffd96b3e368.pck",
+   "sha256": "7ffd96b3e3681b19c37f6879b6316225dc1bd0f03e93404c46e236fd8b98861c",
+   "size": 20731248,
+   "version": 17
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-23T01:04:49Z",
- "serial": 18,
+ "generated_at": "2026-12-23T01:35:58Z",
+ "serial": 19,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
