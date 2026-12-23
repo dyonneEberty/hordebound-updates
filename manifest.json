@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.8.0: traje de guerra no meio do mapa e 1o chefao na 3a onda. Todos os celulares precisam atualizar para jogar juntos."
+  "notes": "0.9.0: inicio mais leve com mais XP, contador de baixas, editor de botoes, cards dos herois, tres habilidades novas e audio novo do chefe. Todos os celulares precisam atualizar para jogar juntos."
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v18-8d91e0481323.pck",
-   "sha256": "8d91e04813232773d6830b22c2adfc8b050cbc2ee20c4c2846789e0e8f270a7a",
-   "size": 27753000,
-   "version": 18
+   "file": "content-c9-v19-8a70ee18c2a8.pck",
+   "sha256": "8a70ee18c2a8095e44dbfd55f1bfd2695164036dcfa47206398f48e765e34e5e",
+   "size": 44564380,
+   "version": 19
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-23T01:49:02Z",
- "serial": 20,
+ "generated_at": "2026-12-23T03:13:16Z",
+ "serial": 21,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
