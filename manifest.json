@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.6.6: disparo multiplo sai do cano da arma, em cone"
+  "notes": "0.8.0: traje de guerra no meio do mapa e 1o chefao na 3a onda. Todos os celulares precisam atualizar para jogar juntos."
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v17-7ffd96b3e368.pck",
-   "sha256": "7ffd96b3e3681b19c37f6879b6316225dc1bd0f03e93404c46e236fd8b98861c",
-   "size": 20731248,
-   "version": 17
+   "file": "content-c9-v18-8d91e0481323.pck",
+   "sha256": "8d91e04813232773d6830b22c2adfc8b050cbc2ee20c4c2846789e0e8f270a7a",
+   "size": 27753000,
+   "version": 18
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-23T01:35:58Z",
- "serial": 19,
+ "generated_at": "2026-12-23T01:49:02Z",
+ "serial": 20,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
