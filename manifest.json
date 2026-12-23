@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.6.4: novo visual da Hacker e do robo melee"
+  "notes": "0.6.5: o tiro sai do cano da arma, mira da Hacker e plasma animado"
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v15-0de4803240ff.pck",
-   "sha256": "0de4803240ffca2f63bdd5069dda12b25f9842ab5a6f576688817ec811e137bd",
-   "size": 20724996,
-   "version": 15
+   "file": "content-c9-v16-242c5a30b344.pck",
+   "sha256": "242c5a30b344f7873d5128ea2511221fa6d2f737f62619bcf7f926f3f008f746",
+   "size": 20730752,
+   "version": 16
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-23T00:33:11Z",
- "serial": 17,
+ "generated_at": "2026-12-23T01:04:49Z",
+ "serial": 18,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
