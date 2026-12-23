@@ -8,7 +8,7 @@
   "latest_code": 9,
   "latest_name": "0.4.1",
   "min_code": 0,
-  "notes": "0.9.0: inicio mais leve com mais XP, contador de baixas, editor de botoes, cards dos herois, tres habilidades novas e audio novo do chefe. Todos os celulares precisam atualizar para jogar juntos."
+  "notes": "0.10.0: Territorio das Maquinas (mapa novo), Colosso IA e laser refeitos, dash na velocidade da luz e drones novos"
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v19-8a70ee18c2a8.pck",
-   "sha256": "8a70ee18c2a8095e44dbfd55f1bfd2695164036dcfa47206398f48e765e34e5e",
-   "size": 44564380,
-   "version": 19
+   "file": "content-c9-v20-526024a0b168.pck",
+   "sha256": "526024a0b1683600852a9c45541051dbfa3674fd637dba7756bb3fe86acbc7e4",
+   "size": 66830780,
+   "version": 20
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-23T03:13:16Z",
- "serial": 21,
+ "generated_at": "2026-12-23T23:39:51Z",
+ "serial": 22,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
