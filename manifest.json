@@ -1,14 +1,14 @@
 {
  "app": {
   "apk": {
-   "file": "hordebound-0.4.1-9d82a6113858.apk",
-   "sha256": "9d82a61138587058c0f2dde9e099fbdbcd69c1f74ad592180ecb078a6f529808",
-   "size": 41881923
+   "file": "hordebound-0.11.0-431561be0bd2.apk",
+   "sha256": "431561be0bd2bf203307b510531aa840bf1b8d2fe1ab4e80bc78ebbb30d10f85",
+   "size": 97093218
   },
-  "latest_code": 9,
-  "latest_name": "0.4.1",
+  "latest_code": 10,
+  "latest_name": "0.11.0",
   "min_code": 0,
-  "notes": "0.10.0: Territorio das Maquinas (mapa novo), Colosso IA e laser refeitos, dash na velocidade da luz e drones novos"
+  "notes": "0.11.0: icone novo da Foice Carmesim e a Hacker com andar e correr refeitos. Instale por cima: seu progresso continua."
  },
  "content": [
   {
@@ -20,15 +20,15 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v20-526024a0b168.pck",
-   "sha256": "526024a0b1683600852a9c45541051dbfa3674fd637dba7756bb3fe86acbc7e4",
-   "size": 66830780,
-   "version": 20
+   "file": "content-c9-v21-b96ee217fcf6.pck",
+   "sha256": "b96ee217fcf6705310f707e3df5befd9ab77d1ac4d2bb5499d2de51c5f672338",
+   "size": 68811472,
+   "version": 21
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-23T23:39:51Z",
- "serial": 22,
+ "generated_at": "2026-12-24T00:58:05Z",
+ "serial": 23,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
