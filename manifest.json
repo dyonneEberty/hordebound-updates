@@ -8,7 +8,7 @@
   "latest_code": 10,
   "latest_name": "0.11.0",
   "min_code": 0,
-  "notes": "0.12.0: Kunoichi, Soldado tanque, magias novas e HUD em neon"
+  "notes": "0.13.0: trajes, cards, vozes dos herois e Kunoichi animada"
  },
  "content": [
   {
@@ -20,22 +20,22 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v24-82f45b0c28e5.pck",
-   "sha256": "82f45b0c28e5b1cb17081e64a94805c5457f98acea5d7098ac1fe2bf1b7e0e4a",
-   "size": 85775936,
-   "version": 24
+   "file": "content-c9-v25-020bb042ac3d.pck",
+   "sha256": "020bb042ac3da563a6d470c27d136a8cb5a89b04f4f95f30c301c51e1b9b5070",
+   "size": 88033940,
+   "version": 25
   },
   {
    "app_code": 10,
-   "file": "content-c10-v3-3714f5267333.pck",
-   "sha256": "3714f526733302a2853bb3993a8cdcb94ca81cbddee7265a50306f6e13f8a7f9",
-   "size": 22746664,
-   "version": 3
+   "file": "content-c10-v4-0d2e4ea8f53f.pck",
+   "sha256": "0d2e4ea8f53f60f4d9d7a138eb0a355a8cf7f671f711f573f175ca5c6913a04c",
+   "size": 31668172,
+   "version": 4
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-24T14:17:35Z",
- "serial": 29,
+ "generated_at": "2026-12-24T18:24:46Z",
+ "serial": 31,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
