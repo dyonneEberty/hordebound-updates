@@ -8,7 +8,7 @@
   "latest_code": 10,
   "latest_name": "0.11.0",
   "min_code": 0,
-  "notes": "0.11.0: icone novo da Foice Carmesim e a Hacker com andar e correr refeitos. Instale por cima: seu progresso continua."
+  "notes": "0.11.1: o menu inicial ganhou vida, com a Hacker lutando contra as maquinas"
  },
  "content": [
   {
@@ -20,15 +20,22 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v21-b96ee217fcf6.pck",
-   "sha256": "b96ee217fcf6705310f707e3df5befd9ab77d1ac4d2bb5499d2de51c5f672338",
-   "size": 68811472,
-   "version": 21
+   "file": "content-c9-v22-48ab66efef32.pck",
+   "sha256": "48ab66efef3286155dc54963dcf9811abb0c6b5879b202ec85ef824b0c43ebf5",
+   "size": 68841856,
+   "version": 22
+  },
+  {
+   "app_code": 10,
+   "file": "content-c10-v1-f3bae65c54b9.pck",
+   "sha256": "f3bae65c54b9339b486b9b48ef61ad69a53ad12da5005d680cdda64db247df55",
+   "size": 601676,
+   "version": 1
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-24T00:58:05Z",
- "serial": 23,
+ "generated_at": "2026-12-24T01:50:27Z",
+ "serial": 25,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
