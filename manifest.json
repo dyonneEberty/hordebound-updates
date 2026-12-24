@@ -8,7 +8,7 @@
   "latest_code": 10,
   "latest_name": "0.11.0",
   "min_code": 0,
-  "notes": "0.13.0: trajes, cards, vozes dos herois e Kunoichi animada"
+  "notes": "0.13.1: quem entra na partida agora v\u00ea as skills, tiros e m\u00edsseis com os mesmos gr\u00e1ficos do host. Todos os celulares precisam atualizar para jogar juntos."
  },
  "content": [
   {
@@ -20,22 +20,22 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v25-020bb042ac3d.pck",
-   "sha256": "020bb042ac3da563a6d470c27d136a8cb5a89b04f4f95f30c301c51e1b9b5070",
-   "size": 88033940,
-   "version": 25
+   "file": "content-c9-v26-76a425c1222d.pck",
+   "sha256": "76a425c1222d4ed0ae06d4db9e9fa1179420ff9862e72013fdd140ac6a11f803",
+   "size": 88036020,
+   "version": 26
   },
   {
    "app_code": 10,
-   "file": "content-c10-v4-0d2e4ea8f53f.pck",
-   "sha256": "0d2e4ea8f53f60f4d9d7a138eb0a355a8cf7f671f711f573f175ca5c6913a04c",
-   "size": 31668172,
-   "version": 4
+   "file": "content-c10-v5-5e900c5584be.pck",
+   "sha256": "5e900c5584be17a35d20bfaef4338402eb2f8b93c434af079725e06cd84a9eec",
+   "size": 31682124,
+   "version": 5
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-24T18:24:46Z",
- "serial": 31,
+ "generated_at": "2026-12-24T19:08:39Z",
+ "serial": 33,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
