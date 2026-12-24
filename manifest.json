@@ -8,7 +8,7 @@
   "latest_code": 10,
   "latest_name": "0.11.0",
   "min_code": 0,
-  "notes": "0.11.1: o menu inicial ganhou vida, com a Hacker lutando contra as maquinas"
+  "notes": "0.11.2: menus novos de armadura e neon"
  },
  "content": [
   {
@@ -20,22 +20,22 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v22-48ab66efef32.pck",
-   "sha256": "48ab66efef3286155dc54963dcf9811abb0c6b5879b202ec85ef824b0c43ebf5",
-   "size": 68841856,
-   "version": 22
+   "file": "content-c9-v23-00adb3385ffd.pck",
+   "sha256": "00adb3385ffdc61d407c2e753c902761daec9f8734303181c731579cb850c34c",
+   "size": 69178348,
+   "version": 23
   },
   {
    "app_code": 10,
-   "file": "content-c10-v1-f3bae65c54b9.pck",
-   "sha256": "f3bae65c54b9339b486b9b48ef61ad69a53ad12da5005d680cdda64db247df55",
-   "size": 601676,
-   "version": 1
+   "file": "content-c10-v2-a866fff77867.pck",
+   "sha256": "a866fff77867f567be5537d209a4a588417732b4007853202a289c14f2143ff2",
+   "size": 1032624,
+   "version": 2
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-24T01:50:27Z",
- "serial": 25,
+ "generated_at": "2026-12-24T02:35:37Z",
+ "serial": 27,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
