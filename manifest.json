@@ -8,7 +8,7 @@
   "latest_code": 10,
   "latest_name": "0.11.0",
   "min_code": 0,
-  "notes": "0.11.2: menus novos de armadura e neon"
+  "notes": "0.12.0: Kunoichi, Soldado tanque, magias novas e HUD em neon"
  },
  "content": [
   {
@@ -20,22 +20,22 @@
   },
   {
    "app_code": 9,
-   "file": "content-c9-v23-00adb3385ffd.pck",
-   "sha256": "00adb3385ffdc61d407c2e753c902761daec9f8734303181c731579cb850c34c",
-   "size": 69178348,
-   "version": 23
+   "file": "content-c9-v24-82f45b0c28e5.pck",
+   "sha256": "82f45b0c28e5b1cb17081e64a94805c5457f98acea5d7098ac1fe2bf1b7e0e4a",
+   "size": 85775936,
+   "version": 24
   },
   {
    "app_code": 10,
-   "file": "content-c10-v2-a866fff77867.pck",
-   "sha256": "a866fff77867f567be5537d209a4a588417732b4007853202a289c14f2143ff2",
-   "size": 1032624,
-   "version": 2
+   "file": "content-c10-v3-3714f5267333.pck",
+   "sha256": "3714f526733302a2853bb3993a8cdcb94ca81cbddee7265a50306f6e13f8a7f9",
+   "size": 22746664,
+   "version": 3
   }
  ],
  "format": 1,
  "game": "hordebound",
- "generated_at": "2026-12-24T02:35:37Z",
- "serial": 27,
+ "generated_at": "2026-12-24T14:17:35Z",
+ "serial": 29,
  "updates_url": "https://buscaaipromos.com.br/v1/updates"
 }
